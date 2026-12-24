@@ -6,7 +6,7 @@ Ideias de desenvolvimento e de arquitetura de software, compartilhadas em públi
 
 | Ideia | Tema | Status | Gist |
 |---|---|---|---|
-| _Nenhuma ideia publicada ainda_ | | | |
+| [Intelligent LLM Gateway & FinOps Router](ideias/rfc_intelligent_llm_gateway_finops_router.md) | IA / FinOps | explorando | — |
 
 ### Status
 
